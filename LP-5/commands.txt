@@ -1,0 +1,18 @@
+To install java -
+sudo apt update
+sudo apt install openjdk-17-jdk
+
+Version check -
+java -version
+javac -version
+
+To compile -  javac *.java
+
+If compile shows error- 
+javac --release 17 *.java
+
+
+Especially for prac01
+rmiregistry
+
+after compile command
